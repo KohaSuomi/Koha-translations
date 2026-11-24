@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: Koha 26.05.04.005\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-10-23 03:05+0000\n"
-"PO-Revision-Date: 2026-11-12 12:43+0200\n"
+"PO-Revision-Date: 2026-11-24 13:31+0200\n"
 "Last-Translator: Anneli Österman <anneli.osterman@koha-suomi.fi>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: fi_FI\n"
@@ -48878,7 +48878,7 @@ msgstr "Tulosta kuitti ja vahvista (P) "
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:1179
 #, c-format
 msgid "Ignore (I) "
-msgstr "Älä huomioi "
+msgstr "Älä huomioi (I) "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:790
 #, c-format
