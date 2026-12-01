@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: Koha 26.05.04.005\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-10-23 03:05+0000\n"
-"PO-Revision-Date: 2026-11-11 15:45+0200\n"
+"PO-Revision-Date: 2026-12-01 15:11+0200\n"
 "Last-Translator: Anneli Österman <anneli.osterman@koha-suomi.fi>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: fi_FI\n"
@@ -1329,7 +1329,7 @@ msgstr "Aktivoi"
 
 #: koha-tmpl/intranet-tmpl/prog/js/holds.js:1846
 msgid "Suspend on"
-msgstr "Keskeytä varaus"
+msgstr "Keskeytetty, aktivoituu"
 
 #: koha-tmpl/intranet-tmpl/prog/js/holds.js:1853
 msgid "Suspend until"
